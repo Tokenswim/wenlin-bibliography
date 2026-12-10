@@ -30,4 +30,6 @@
 
 ## License
 
-MIT
+[CC BY-NC 4.0](LICENSE)：可自由使用、修改、分享，须署名，不得用于商业用途。
+
+Creative Commons Attribution-NonCommercial 4.0 International
